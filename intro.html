@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern UI Homepage</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background-color: #0f1b2b; color: white; }
+    header { background-color: #091322; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 24px; }
+    nav a { color: #ffffffcc; text-decoration: none; margin: 0 15px; font-size: 16px; }
+    .hero { background: url('https://i.imgur.com/VJSUt3O.jpg') no-repeat center center/cover; height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+    .hero h2 { font-size: 48px; color: white; margin-bottom: 20px; }
+    .hero p { max-width: 600px; font-size: 18px; color: #ddd; margin-bottom: 30px; }
+    .hero a { padding: 15px 30px; background-color: #e91e63; color: white; border: none; border-radius: 5px; font-size: 16px; text-decoration: none; }
+    .features { background-color: #162433; padding: 60px 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .card { background-color: #1e2a38; padding: 20px; border-radius: 10px; width: 250px; text-align: center; transition: 0.3s ease; }
+    .card:hover { background-color: #27394e; }
+    .products { background-color: #0f1b2b; padding: 50px 30px; display: flex; justify-content: center; gap: 30px; }
+    .product-box { background-color: #1a2d45; padding: 20px; border-radius: 10px; width: 300px; }
+    .product-box h3 { color: #e91e63; margin-bottom: 10px; }
+    .product-box p { font-size: 15px; color: #ccc; }
+    footer { background-color: #091322; color: #aaa; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My UI Toolkit</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="videos.html">Videos</a>
+      <a href="contact.html">Contact Me</a>
+      <a href="https://store.epicgames.com/en-US" target="_blank" style="color: #e91e63; font-weight: bold;">Visit Epic Games</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>The Last of Us Experience</h2>
+    <p>Discover powerful storytelling and immersive gameplay in a post-apocalyptic world. Now available on Epic Games Store.</p>
+    <a href="https://store.epicgames.com/en-US" target="_blank">Go to Store</a>
+  </section>
+
+  <section class="features">
+    <div class="card">Web Components</div>
+    <div class="card">Contact Me</div>
+    <div class="card">Desktop Components</div>
+    <div class="card">Dashboards</div>
+    <div class="card">Testing Tools</div>
+    <div class="card">UX/UI Kits</div>
+  </section>
+
+  <section class="products">
+    <div class="product-box">
+      <h3>Telerik DevCraft</h3>
+      <p>Includes all .NET and JavaScript UI libraries to build feature-rich apps faster and deliver high performance.</p>
+    </div>
+    <div class="product-box">
+      <h3>Kendo UI</h3>
+      <p>A powerful set of UI components for JavaScript frameworks like Angular, React, Vue, and jQuery.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 My UI Toolkit. All rights reserved.
+  </footer>
+</body>
+</html>
